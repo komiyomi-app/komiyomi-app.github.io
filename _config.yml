@@ -1,7 +1,9 @@
 title: Komiyomi
-description: Legal pages for the Komiyomi Android app
-theme: minima
+description: A tracker-first anime and manga app for Android. Free, open source, no ads.
 url: "https://komiyomi-app.github.io"
-header_pages:
-  - privacy.md
-  - terms.md
+contact_email: komiyomiapp@gmail.com
+github_url: https://github.com/komiyomi-app/komiyomi
+releases_url: https://github.com/komiyomi-app/komiyomi/releases
+markdown: kramdown
+exclude:
+  - README.md

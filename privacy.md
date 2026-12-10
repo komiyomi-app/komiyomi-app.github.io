@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Privacy policy
+eyebrow: Legal
+lead: Komiyomi has no servers of its own and does not collect your data.
 permalink: /privacy.html
 ---
 
@@ -81,4 +83,4 @@ seen in the history of the [website's repository](https://github.com/komiyomi-ap
 
 ## Contact
 
-Questions: open an issue at [github.com/komiyomi-app/komiyomi](https://github.com/komiyomi-app/komiyomi/issues).
+Email [komiyomiapp@gmail.com](mailto:komiyomiapp@gmail.com), or see the [contact page](contact.html).

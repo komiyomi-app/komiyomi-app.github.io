@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.title != "Home" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <meta name="theme-color" content="#5B4BDB">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/logo.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body class="{{ page.body_class }}">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/logo.svg' | relative_url }}" alt="" width="36" height="36">
+      <span>Komiyomi</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      {% assign nav = "about,changelog,contact" | split: "," %}
+      {% for n in nav %}
+        {% assign url = "/" | append: n | append: ".html" %}
+        <a href="{{ url | relative_url }}"{% if page.url == url %} aria-current="page"{% endif %}>{{ n | capitalize }}</a>
+      {% endfor %}
+    </nav>
+    <a class="btn btn-filled btn-small" href="{{ site.releases_url }}">Get the app</a>
+  </header>
+
+  <main id="main">
+    {{ content }}
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="{{ '/assets/logo.svg' | relative_url }}" alt="" width="44" height="44">
+        <p><strong>Komiyomi</strong><br>Free and open source. No ads, no tracking.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h2>App</h2>
+          <a href="{{ '/' | relative_url }}">Home</a>
+          <a href="{{ '/about.html' | relative_url }}">About us</a>
+          <a href="{{ '/changelog.html' | relative_url }}">Changelog</a>
+          <a href="{{ site.github_url }}">Source code</a>
+        </div>
+        <div>
+          <h2>Legal</h2>
+          <a href="{{ '/privacy.html' | relative_url }}">Privacy policy</a>
+          <a href="{{ '/terms.html' | relative_url }}">Terms and conditions</a>
+          <a href="{{ '/copyright.html' | relative_url }}">Copyright</a>
+        </div>
+        <div>
+          <h2>Help</h2>
+          <a href="{{ '/contact.html' | relative_url }}">Contact us</a>
+          <a href="{{ site.github_url }}/issues">Report a bug</a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-note">© {{ site.time | date: "%Y" }} The Komiyomi Open Source Project · Apache License 2.0</p>
+  </footer>
+</body>
+</html>

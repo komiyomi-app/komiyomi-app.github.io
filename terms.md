@@ -1,6 +1,8 @@
 ---
 layout: page
-title: Terms of use
+title: Terms and conditions
+eyebrow: Legal
+lead: The rules for using the Komiyomi app.
 permalink: /terms.html
 ---
 
@@ -8,7 +10,7 @@ permalink: /terms.html
 
 _Last updated: DATE_
 
-These terms apply when you use the Komiyomi Android app ("the app"). By using the app, you agree to them.
+These terms and conditions apply when you use the Komiyomi Android app ("the app"). By using the app, you agree to them.
 
 ## The app is free and open source
 
@@ -52,4 +54,4 @@ These terms may change. Changes are posted on this page with a new "Last updated
 
 ## Contact
 
-Open an issue at [github.com/komiyomi-app/komiyomi](https://github.com/komiyomi-app/komiyomi/issues).
+Email [komiyomiapp@gmail.com](mailto:komiyomiapp@gmail.com), or see the [contact page](contact.html).
