@@ -11,7 +11,7 @@ permalink: /changelog.html
 <!-- Add the newest release at the top. Copy the notes from CHANGELOG.md in the app repo. -->
 
 <div class="release" markdown="1">
-## First release <span class="tag">Unreleased</span>
+## First release <span class="tag">Coming soon</span>
 
 ### Added
 - Tracker-first Discover, Search and title pages.

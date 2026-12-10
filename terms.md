@@ -6,9 +6,7 @@ lead: The rules for using the Komiyomi app.
 permalink: /terms.html
 ---
 
-> **DRAFT. This is not legal advice.** The project maintainer must review it before relying on it.
-
-_Last updated: DATE_
+_Last updated: December 10, 2026_
 
 These terms and conditions apply when you use the Komiyomi Android app ("the app"). By using the app, you agree to them.
 

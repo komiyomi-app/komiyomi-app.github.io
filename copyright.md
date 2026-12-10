@@ -6,7 +6,7 @@ lead: Who owns what, and what to do if you think your rights are being infringed
 permalink: /copyright.html
 ---
 
-> **DRAFT. This is not legal advice.** The project maintainer must review it before relying on it.
+_Last updated: December 10, 2026_
 
 ## The app's code
 

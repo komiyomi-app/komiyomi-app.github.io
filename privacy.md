@@ -6,9 +6,7 @@ lead: Komiyomi has no servers of its own and does not collect your data.
 permalink: /privacy.html
 ---
 
-> **DRAFT. This is not legal advice.** The project maintainer must review it before relying on it.
-
-_Last updated: DATE_
+_Last updated: December 10, 2026_
 
 Komiyomi is a free, open-source Android app for tracking anime and manga. This policy explains what
 happens to your data when you use it. In short: **Komiyomi has no servers of its own and does not collect
